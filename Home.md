@@ -15,7 +15,7 @@ Ideas for static checking:
 - collect warnings from smoketest-installation
 - <DisableSpecificWarnings>
 - solutions containing non-existing projects
-- projects containing non-existing files *.h or *.txt etc.
+- projects containing non-existing files *.h or *.txt etc. (this can cause project-full build / inhibit incremental building)
 - project build after a project-rebuild should not be compiling anything
 - check version numbers in scots component package.useonly.xml
 -  ERROR: RegAsm : error RA0000 : CLR assembly 'C:\SB\motion_mainFDT\bin\Release64\x.dll' was imported from a type library and cannot be re-exported to a type library.  Make sure the type library from which the assembly was imported is registered.
