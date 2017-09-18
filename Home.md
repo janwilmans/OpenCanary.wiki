@@ -3,6 +3,7 @@ Welcome to the OpenCanary wiki!
 Ideas for static checking:
 - check project files for duplicate file-references (vs2013 seems to add references in .filter files multiple times ??)
 - guid uniqueness over IDLs
+- 'Register output' should always be ON for projects that build COM type-libraries (.tlb)
 - project references that use 'link referenced library' for non-static libraries
 - using namespace in header files!!!
 - including files (.h and .cpp) from a different projects! (../ backreferences can only go into /shared or /sdk folders that are closing to the root) not into other projects, or lower /shared folders.
@@ -23,3 +24,4 @@ Ideas for static checking:
 - Missing "Label" attribute
 - strange messages ?? " A system error has occurred" , "System error 1067 has occurred", "The process terminated unexpectedly."
 - remore LIBID_ referenecs
+
