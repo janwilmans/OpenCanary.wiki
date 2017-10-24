@@ -5,8 +5,9 @@ Ideas for static checking:
 - guid uniqueness over IDLs
 - 'Register output' should always be ON for projects that build COM type-libraries (.tlb)
 - project references that use 'link referenced library' for non-static libraries
-- using namespace in header files!!!
-- including files (.h and .cpp) from a different projects! (../ backreferences can only go into /shared or /sdk folders that are closing to the root) not into other projects, or lower /shared folders.
+- using namespace in header files == error!!!
+- including files (.h and .cpp) from a different projects! (../ backreferences can only go into /shared or /sdk folders that are closer to the root) not into other projects, or lower /shared folders.
+- files that are never used (.h/.cpp) aka dead code
 - pre c++11 non-'std'::make_unique references (custom make_unique implementations)
 - projects that dont have Warning level 4 and 'set warnings as errors'
 - ignore "derives publicly from class 'CComObjectRootEx' "
