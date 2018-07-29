@@ -26,3 +26,8 @@ Ideas for static checking:
 - strange messages ?? " A system error has occurred" , "System error 1067 has occurred", "The process terminated unexpectedly."
 - remore LIBID_ referenecs
 
+- check for     if (&foo == nullptr) {}
+a reference cannot be bound to dereferenced null pointer in well-defined C++ code; comparison may be assumed to always evaluate to false [-Wtautological-undefined-compare]
+
+
+
